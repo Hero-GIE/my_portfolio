@@ -3,1134 +3,591 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Frank Adams Gyem | Full-Stack Developer</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    <title>Frank Gyem | Backend Engineer &amp; Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Frank Gyem is a backend engineer and full-stack developer in Accra, Ghana, building web and mobile applications with Laravel, Flutter, MySQL, React and Vue.js."
     />
+    <meta name="color-scheme" content="light dark" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="enhancements.css" />
+    <link rel="stylesheet" href="banner.css" />
   </head>
   <body>
-    <header>
-      <div class="container">
-        <nav>
-          <div class="logo">FOAG</div>
-          <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-          <div class="hamburger">
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
-          </div>
-        </nav>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="#top" class="brand">Frank Gyem</a>
+
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          Menu
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </div>
     </header>
 
-    <section id="home" class="hero">
-      <div class="hero-overlay"></div>
-      <div class="hero-bg-image"></div>
-      <div class="container">
-        <div class="hero-content">
-          <h4 class="hero-pre-title">Full-Stack Developer</h4>
-          <h1 class="hero-title">Hi, I'm <span>Frank Adams Gyem</span></h1>
-          <p class="hero-description">
-            I craft high-performing digital experiences with modern web
-            technologies, focused on clean code and intuitive design.
-          </p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">
-              <span>View My Work</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-            <a href="#contact" class="btn btn-outline">
-              <span>Contact Me</span>
-              <i class="fas fa-paper-plane"></i>
-            </a>
-          </div>
-          <!-- Achievement Badges -->
-          <div class="achievement-badges">
-            <div class="badge">
-              <i class="fas fa-medal"></i>
-              <span>5+ Years Experience</span>
+    <main id="top">
+      <!-- ───────────── Hero ───────────── -->
+      <section class="hero hero--banner">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1 class="rise" style="--i: 0">
+              Backend engineer for web and mobile products.
+            </h1>
+            <p class="lead rise" style="--i: 1">
+              I'm Frank Gyem, a developer in Accra. I build and maintain
+              full-stack web and mobile applications with Laravel, Flutter, MySQL, React
+              and Vue.js.
+            </p>
+            <div class="hero-actions rise" style="--i: 2">
+              <a href="#work" class="btn btn-primary">View my work</a>
+              <a href="mailto:franklinadams773@gmail.com" class="btn btn-ghost"
+                >Email me</a
+              >
             </div>
-            <div class="badge">
-              <i class="fas fa-star"></i>
-              <span>97% Client Satisfaction</span>
-            </div>
+            <p class="availability rise" style="--i: 3">
+              <span class="dot" aria-hidden="true"></span>
+              Available for freelance work and full-time roles
+            </p>
           </div>
+
         </div>
-        <div class="hero-image">
-          <div class="image-wrapper">
-            <img
-              src="./images/hero.jpg"
-              alt="Developer Portrait"
-              class="profile-img"
-            />
-            <div class="tech-icons">
-              <i class="fab fa-js" title="JavaScript"></i>
-              <i class="fab fa-angular" title="Angular"></i>
-              <i class="fab fa-react" title="React"></i>
-              <i class="fab fa-node-js" title="Node.js"></i>
-            </div>
-            <!-- Floating elements for visual appeal -->
-            <div class="floating-element element-1"></div>
-            <div class="floating-element element-2"></div>
-            <div class="floating-element element-3"></div>
-          </div>
+      </section>
+
+      <!-- ───────────── Tech marquee ───────────── -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Laravel</span><span>MySQL</span><span>React</span
+          ><span>Vue.js</span><span>Node.js</span><span>REST APIs</span
+          ><span>Flutter</span><span>Firebase</span>
         </div>
       </div>
-      <div class="scroll-indicator">
-        <span>Scroll Down</span>
-        <div class="mouse">
-          <div class="wheel"></div>
-        </div>
-      </div>
-    </section>
 
-    <section id="about" class="about">
-      <div class="container">
-        <div class="section-header">
-          <h5 class="section-subtitle">Get To Know Me</h5>
-          <h2 class="section-title">About Me</h2>
-        </div>
-        <div class="about-content">
-          <div class="about-text">
-            <div class="intro-text">
-              <p class="highlighted">
-                I'm a passionate full-stack developer with
-                <span class="accent">5+ years</span> of experience building
-                scalable web and mobile applications. I specialize in JavaScript
-                technologies across the entire stack.
-              </p>
-              <p>
-                My approach combines
-                <span class="highlight">clean code principles</span> with
-                <span class="highlight">user-centered design</span> to create
-                solutions that are both technically robust and delightful to
-                use.
-              </p>
-              <p>
-                When I'm not coding, you can find me
-                <span class="highlight"
-                  >contributing to open-source projects</span
-                >, mentoring junior developers, or exploring new technologies.
-              </p>
-            </div>
-
-            <div class="experience">
-              <div class="exp-item">
-                <div class="exp-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                    ></path>
-                    <polyline points="14 2 14 8 20 8"></polyline>
-                    <line x1="16" y1="13" x2="8" y2="13"></line>
-                    <line x1="16" y1="17" x2="8" y2="17"></line>
-                    <polyline points="10 9 9 9 8 9"></polyline>
-                  </svg>
-                </div>
-                <h3>5+</h3>
-                <p>Years Experience</p>
-              </div>
-              <div class="exp-item">
-                <div class="exp-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
-                    ></polygon>
-                  </svg>
-                </div>
-                <h3>15+</h3>
-                <p>Projects Completed</p>
-              </div>
-              <div class="exp-item">
-                <div class="exp-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                  </svg>
-                </div>
-                <h3>97%</h3>
-                <p>Client Satisfaction</p>
-              </div>
-            </div>
-
-            <!-- Skills Preview -->
-            <div class="skills-preview">
-              <h4>Core Expertise</h4>
-              <div class="skills-tags">
-                <span class="skill-tag frontend">React</span>
-                <span class="skill-tag backend">Node.js</span>
-                <span class="skill-tag frontend">TypeScript</span>
-                <span class="skill-tag mobile">Flutter</span>
-                <span class="skill-tag backend">Firebase</span>
-                <span class="skill-tag backend">MongoDB</span>
-                <span class="skill-tag design">UI/UX Design</span>
-                <span class="skill-tag design">Graphic Design</span>
-                <span class="skill-tag backend">REST APIs</span>
-                <span class="skill-tag backend">Express.js</span>
-                <span class="skill-tag backend">MySQL</span>
-                <span class="skill-tag backend">Appwrite</span>
-                <span class="skill-tag design">Figma</span>
-                <span class="skill-tag tools">Git & GitHub</span>
-                <span class="skill-tag frontend">Responsive Design</span>
-                <span class="skill-tag tools">Performance Optimization</span>
-                <span class="skill-tag more">and more...</span>
-              </div>
-            </div>
+      <!-- ───────────── Professional work ───────────── -->
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Professional work</h2>
+            <p>
+              As a backend engineer, I've contributed to platforms built with
+              React, Vue.js, Laravel (PHP/Blade) and MySQL.
+            </p>
           </div>
 
-          <div class="about-image">
-            <div class="image-frame">
-              <img
-                src="https://images.unsplash.com/photo-1619410283995-43d9134e7656?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cHJvZ3JhbW1pbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
-                alt="About Image"
-              />
-              <div class="frame-decoration"></div>
-              <div class="floating-elements">
-                <div class="floating-element element-1">
-                  <span>Full-Stack</span>
-                </div>
-                <div class="floating-element element-2">
-                  <span>Problem Solver</span>
-                </div>
-                <div class="floating-element element-3">
-                  <span>Creative</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+          <ul class="work-list">
+            <li>
+              <a
+                class="work-row"
+                href="https://admin.blackorbitfoundation.org/login"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3 class="work-name">Black Orbit Foundation</h3>
+                <p class="work-desc">
+                  Website, mobile app and admin web app.
+                </p>
+                <span class="work-link"
+                  >admin.blackorbitfoundation.org<span class="sr-only">
+                    (opens in a new tab)</span
+                  ></span
+                >
+              </a>
+            </li>
 
-    <section id="skills" class="skills">
-      <div class="container">
-        <div class="section-header">
-          <h5 class="section-subtitle">What I Offer</h5>
-          <h2 class="section-title">Technical Skills</h2>
-        </div>
-
-        <div class="skills-container">
-          <!-- Languages -->
-          <div class="skill-category">
-            <div class="category-header">
-              <i class="fas fa-code"></i>
-              <h3>Languages</h3>
-            </div>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-js"></i>
-                  <span>JavaScript</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-python"></i>
-                  <span>Python</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-php"></i>
-                  <span>PHP</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-terminal"></i>
-                  <span>TypeScript</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-code"></i>
-                  <span>Dart</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-code"></i>
-                  <span>HTML & CSS & TailwindCSS</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-code"></i>
-                  <span>C++</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Frameworks & Libraries -->
-          <div class="skill-category">
-            <div class="category-header">
-              <i class="fas fa-layer-group"></i>
-              <h3>Frameworks & Libraries</h3>
-            </div>
-
-            <div class="skill-items">
-              <!-- Node.js -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-node-js"></i>
-                  <span>Node.js</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-
-              <!-- Express.js -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-server"></i>
-                  <span>Express.js</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-
-              <!-- NestJS -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-cube"></i>
-                  <span>NestJS</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-
-              <!-- React -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-react"></i>
-                  <span>React</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 99%"></div>
-                </div>
-              </div>
-
-              <!-- Laravel -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-laravel"></i>
-                  <span>Laravel</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 92%"></div>
-                </div>
-              </div>
-
-              <!-- Flutter -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-flutter"></i>
-                  <span>Flutter</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-
-              <!-- Angular -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-angular"></i>
-                  <span>Angular</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 85%"></div>
-                </div>
-              </div>
-
-              <!-- Next.js -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-bolt"></i>
-                  <span>Next.js</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 94%"></div>
-                </div>
-              </div>
-              <!-- Next.js -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-bolt"></i>
-                  <span>Vue</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 94%"></div>
-                </div>
-              </div>
-
-              <!-- Django -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-leaf"></i>
-                  <span>Django</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 88%"></div>
-                </div>
-              </div>
-
-              <!-- Bootstrap -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-bootstrap"></i>
-                  <span>Bootstrap</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 97%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Databases, APIs & Tools -->
-          <div class="skill-category">
-            <div class="category-header">
-              <i class="fas fa-database"></i>
-              <h3>Databases, APIs & Tools</h3>
-            </div>
-
-            <div class="skill-items">
-              <!-- MongoDB -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-leaf"></i>
-                  <span>MongoDB</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-
-              <!-- MySQL -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-database"></i>
-                  <span>MySQL</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 92%"></div>
-                </div>
-              </div>
-
-              <!-- PostgreSQL -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-database"></i>
-                  <span>PostgreSQL</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-
-              <!-- SQLite -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-folder-open"></i>
-                  <span>SQLite</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 85%"></div>
-                </div>
-              </div>
-
-              <!-- Firebase -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-fire"></i>
-                  <span>Firebase</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 89%"></div>
-                </div>
-              </div>
-
-              <!-- REST API -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-network-wired"></i>
-                  <span>REST API</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 98%"></div>
-                </div>
-              </div>
-
-              <!-- Postman -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-paper-plane"></i>
-                  <span>Postman</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 97%"></div>
-                </div>
-              </div>
-
-              <!-- Swagger -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-book"></i>
-                  <span>Swagger / OpenAPI</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 90%"></div>
-                </div>
-              </div>
-
-              <!-- Docker -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-docker"></i>
-                  <span>Docker</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 88%"></div>
-                </div>
-              </div>
-
-              <!-- Nginx -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fas fa-server"></i>
-                  <span>Nginx</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 80%"></div>
-                </div>
-              </div>
-
-              <!-- AWS -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-aws"></i>
-                  <span>CDN</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 75%"></div>
-                </div>
-              </div>
-
-              <!-- Figma -->
-              <div class="skill-item">
-                <div class="skill-info">
-                  <i class="fab fa-figma"></i>
-                  <span>Figma</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-level" style="width: 95%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="projects">
-      <div class="container">
-        <div class="section-header">
-          <h5 class="section-subtitle">My Portfolio</h5>
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-description">
-            Here are some of my recent projects that showcase my skills and
-            expertise
-          </p>
-        </div>
-        <div class="projects-grid">
-          <!-- CodeTest Platform -->
-          <div class="project-card featured">
-            <div class="project-badge">Featured</div>
-
-            <div class="project-image">
-              <img src="./images/flux.png" alt="FashionFlux Project" />
-              <div class="project-overlay">
-                <div class="project-links">
+            <li>
+              <div class="work-row">
+                <h3 class="work-name">Attendily Registration App</h3>
+                <p class="work-desc">Registration app for mobile.</p>
+                <span class="work-link store-links">
+                  <!-- Replace both URLs with the real store links -->
                   <a
-                    href="https://fashionflux-sage.vercel.app/"
+                    href="YOUR_GOOGLE_PLAY_URL"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="project-link"
-                    title="View Project"
+                    >Google Play<span class="sr-only">
+                      (opens in a new tab)</span
+                    ></a
                   >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
+                  <a
+                    href="YOUR_APP_STORE_URL"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >App Store<span class="sr-only">
+                      (opens in a new tab)</span
+                    ></a
+                  >
+                </span>
               </div>
-            </div>
+            </li>
 
-            <div class="project-info">
+            <li>
+              <a
+                class="work-row"
+                href="https://techinghanaconference.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3 class="work-name">Tech in Ghana</h3>
+                <p class="work-desc">Platform development and maintenance.</p>
+                <span class="work-link"
+                  >techinghanaconference.com<span class="sr-only">
+                    (opens in a new tab)</span
+                  ></span
+                >
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="work-row"
+                href="https://comehometoafrica.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3 class="work-name">Come Home to Africa</h3>
+                <p class="work-desc">Website development and maintenance.</p>
+                <span class="work-link"
+                  >comehometoafrica.com<span class="sr-only">
+                    (opens in a new tab)</span
+                  ></span
+                >
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="work-row"
+                href="https://makeafricaborderlessnow.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3 class="work-name">Make Africa Borderless Now</h3>
+                <p class="work-desc">Website development and maintenance.</p>
+                <span class="work-link"
+                  >makeafricaborderlessnow.com<span class="sr-only">
+                    (opens in a new tab)</span
+                  ></span
+                >
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="work-row"
+                href="https://app.africaprosperitynetwork.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3 class="work-name">Africa Prosperity Network</h3>
+                <p class="work-desc">Web app development and maintenance.</p>
+                <span class="work-link"
+                  >app.africaprosperitynetwork.com<span class="sr-only">
+                    (opens in a new tab)</span
+                  ></span
+                >
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ───────────── Other projects ───────────── -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Other projects</h2>
+            <p>Things I've built across web and mobile.</p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project">
+              <img
+                src="./images/flux.png"
+                alt="FashionFlux website"
+                loading="lazy"
+                decoding="async"
+              />
               <h3>FashionFlux</h3>
               <p>
-                A creative fashion design project uploaded by a FashionFlux
-                student. All student submissions go through an approval process
-                where admins verify the quality and originality before
-                displaying them publicly. This project showcases modern design
-                concepts, fabric creativity, and unique styling techniques.
+                A fashion design showcase. Student submissions are reviewed by
+                admins for quality and originality before they appear publicly.
               </p>
+              <p class="project-tech">MongoDB, Node.js, Express, Vercel</p>
+              <p class="project-links">
+                <a
+                  href="https://fashionflux-sage.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live demo</a
+                >
+              </p>
+            </article>
 
-              <div class="project-tech">
-                <span>MongoDB</span>
-                <span>Nodejs</span>
-                <span>Express</span>
-                <span>Vercel</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- OK Web App (E-commerce) -->
-          <div class="project-card">
-            <div class="project-image">
+            <article class="project">
               <img
                 src="./images/ok.png"
-                alt="OK Web App - E-commerce Platform"
+                alt="OK Web App e-commerce platform"
+                loading="lazy"
+                decoding="async"
               />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://ok-app-1mnt.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="User Live Demo"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a
-                    href="https://ok-app-iood.vercel.app"
-                    class="project-link"
-                    title="Admin Live Demo"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
               <h3>OK Web App (E-commerce)</h3>
               <p>
-                Full-featured e-commerce platform with React frontend,
-                Express/Node.js backend, and Firebase database. Includes product
-                management, cart functionality, and user authentication.
+                E-commerce platform with product management, a shopping cart and
+                user authentication.
               </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>Express</span>
-                <span>Node.js</span>
-                <span>Firebase</span>
-              </div>
-            </div>
-          </div>
+              <p class="project-tech">React, Express, Node.js, Firebase</p>
+              <p class="project-links">
+                <a
+                  href="https://ok-app-1mnt.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >User demo</a
+                >
+                <a
+                  href="https://ok-app-iood.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Admin demo</a
+                >
+              </p>
+            </article>
 
-          <!-- Fitness Mobile App -->
-          <div class="project-card">
-            <div class="project-image">
+            <article class="project">
               <img
-                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
-                alt="Fitness Mobile App"
+                src="./images/or.png"
+                alt="NGO website"
+                loading="lazy"
+                decoding="async"
               />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.fitnessapp"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Play Store"
-                  >
-                    <i class="fab fa-google-play"></i>
-                  </a>
-                  <a
-                    href="https://apps.apple.com/us/app/fitness-app/id123456789"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="App Store"
-                  >
-                    <i class="fab fa-apple"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <h3>Fitness Mobile App</h3>
-              <p>
-                Cross-platform fitness application built with Flutter and
-                Firebase. Features workout tracking, nutrition plans, and
-                progress analytics.
-              </p>
-              <div class="project-tech">
-                <span>Flutter</span>
-                <span>Firebase</span>
-                <span>Dart</span>
-                <span>Google Fit API</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- NGO Website -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/or.png" alt="NGO Website" />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://ngo-tawny-sigma.vercel.app"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Live Demo"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
               <h3>NGO Website</h3>
               <p>
-                Comprehensive website for a non-profit organization with
-                donation system, event management, and Paystack payment
-                integration.
+                Website for a non-profit organisation with donations, event
+                management and Paystack payments.
               </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>Express</span>
-                <span>Node.js</span>
-                <span>Paystack API</span>
-              </div>
-            </div>
-          </div>
+              <p class="project-tech">
+                React, Express, Node.js, Paystack API
+              </p>
+              <p class="project-links">
+                <a
+                  href="https://ngo-tawny-sigma.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live demo</a
+                >
+              </p>
+            </article>
 
-          <!-- PurpleChat -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/purple.png" alt="PurpleChat" />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://purple-chat-five.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Live Demo"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
+            <article class="project">
+              <img
+                src="./images/purple.png"
+                alt="PurpleChat app"
+                loading="lazy"
+                decoding="async"
+              />
               <h3>PurpleChat</h3>
               <p>
-                PurpleChat is a fast, secure, and user-friendly chat platform
-                that lets you connect instantly with friends, family, and
-                colleagues — all in a clean, modern purple-themed interface
+                A fast, secure chat platform for staying in touch with friends,
+                family and colleagues, in a clean purple interface.
               </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>Express</span>
-                <span>Node.js</span>
-                <span>Firebase</span>
-                <span>Websocket</span>
-              </div>
-            </div>
-          </div>
+              <p class="project-tech">
+                React, Express, Node.js, Firebase, WebSocket
+              </p>
+              <p class="project-links">
+                <a
+                  href="https://purple-chat-five.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live demo</a
+                >
+              </p>
+            </article>
 
-          <!-- eHealth Website -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/ehealth.png" alt="eHealth Website" />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://www.ehealthgh.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Live Demo"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
+            <article class="project">
+              <img
+                src="./images/ehealth.png"
+                alt="eHealth Technologies website"
+                loading="lazy"
+                decoding="async"
+              />
               <h3>eHealth Technologies Website</h3>
               <p>
-                Healthcare platform connecting patients with medical
-                professionals. Includes appointment scheduling, telemedicine,
-                and health records.
+                Healthcare platform that connects patients with medical
+                professionals, with appointment scheduling, telemedicine and
+                health records.
               </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>Node.js</span>
-                <span>Typescript</span>
-                <span>Express</span>
-              </div>
-            </div>
-          </div>
+              <p class="project-tech">
+                React, Node.js, TypeScript, Express
+              </p>
+              <p class="project-links">
+                <a
+                  href="https://www.ehealthgh.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live site</a
+                >
+              </p>
+            </article>
 
-          <!-- MyHealth Mobile App -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/myhealth.png" alt="MyHealth Mobile App" />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.ehealth.myhealth&hl=en"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Play Store"
-                  >
-                    <i class="fab fa-google-play"></i>
-                  </a>
-                  <a
-                    href="https://apps.apple.com/us/app/pharmacare/id987654321"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="App Store"
-                  >
-                    <i class="fab fa-apple"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
+            <article class="project">
+              <img
+                src="./images/myhealth.png"
+                alt="MyHealth mobile app"
+                loading="lazy"
+                decoding="async"
+              />
               <h3>MyHealth Mobile App</h3>
               <p>
-                Pharmacy management app with medication tracking, reminders, and
-                pharmacy locator. Backend developed with Node.js and MongoDB.
+                Pharmacy management app with medication tracking, reminders and
+                a pharmacy locator.
               </p>
-              <div class="project-tech">
-                <span>Node.js</span>
-                <span>MySql</span>
-                <span>Express</span>
-                <span>Typescript</span>
-                <span>Push Notifications</span>
-                <span>REST API</span>
-                <span>Firebase Auth</span>
-              </div>
-            </div>
-          </div>
+              <p class="project-tech">
+                Node.js, MySQL, Express, TypeScript, Firebase Auth, Push
+                notifications, REST API
+              </p>
+              <p class="project-links">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.ehealth.myhealth&hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Google Play</a
+                >
+              </p>
+            </article>
 
-          <!-- PharmaCare Mobile App -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/pharcare.png" alt="PharmCare Mobile App" />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.ehealth.pharmacare&hl=en"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Play Store"
-                  >
-                    <i class="fab fa-google-play"></i>
-                  </a>
-                  <a
-                    href="https://apps.apple.com/us/app/pharmacare/id987654321"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="App Store"
-                  >
-                    <i class="fab fa-apple"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
+            <article class="project">
+              <img
+                src="./images/pharcare.png"
+                alt="PharmaCare mobile app"
+                loading="lazy"
+                decoding="async"
+              />
               <h3>PharmaCare Mobile App</h3>
               <p>
-                Pharmacy management app with medication tracking, reminders, and
-                pharmacy locator. Backend developed with Node.js and MongoDB.
+                Pharmacy management app with medication tracking, reminders and
+                a pharmacy locator.
               </p>
-              <div class="project-tech">
-                <span>Node.js</span>
-                <span>MySql</span>
-                <span>Express</span>
-                <span>Typescript</span>
-                <span>Push Notifications</span>
-                <span>Firebase Auth</span>
-                <span>REST API</span>
-              </div>
-            </div>
-          </div>
+              <p class="project-tech">
+                Node.js, MySQL, Express, TypeScript, Firebase Auth, Push
+                notifications, REST API
+              </p>
+              <p class="project-links">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.ehealth.pharmacare&hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Google Play</a
+                >
+              </p>
+            </article>
 
-          <!-- My Doctor Mobile App -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/mydoctor.png" alt="My Doctor Mobile App" />
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.ehealth.my.doctor&hl=en"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="Play Store"
-                  >
-                    <i class="fab fa-google-play"></i>
-                  </a>
-                  <a
-                    href="https://apps.apple.com/us/app/my-doctor/id567891234"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    title="App Store"
-                  >
-                    <i class="fab fa-apple"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
+            <article class="project">
+              <img
+                src="./images/mydoctor.png"
+                alt="MyDoctor mobile app"
+                loading="lazy"
+                decoding="async"
+              />
               <h3>MyDoctor Mobile App</h3>
               <p>
-                Doctor-patient communication platform with appointment
-                scheduling, prescription management, and health analytics.
-                Backend services built with Node.js.
+                Doctor and patient communication with appointment scheduling,
+                prescription management and health analytics.
               </p>
-              <div class="project-tech">
-                <span>Node.js</span>
-                <span>MySql</span>
-                <span>Express</span>
-                <span>Typescript</span>
-                <span>Push Notifications</span>
-                <span>REST API</span>
-                <span>Firebase Auth</span>
-              </div>
-            </div>
-          </div>
-        </div>
+              <p class="project-tech">
+                Node.js, MySQL, Express, TypeScript, Firebase Auth, Push
+                notifications, REST API
+              </p>
+              <p class="project-links">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.ehealth.my.doctor&hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Google Play</a
+                >
+              </p>
+            </article>
 
-        <!-- Project Stats -->
-        <div class="project-stats">
-          <div class="stat-item">
-            <h3>15+</h3>
-            <p>Projects Completed</p>
-          </div>
-          <div class="stat-item">
-            <h3>5+</h3>
-            <p>Years Experience</p>
-          </div>
-          <div class="stat-item">
-            <h3>10+</h3>
-            <p>Happy Clients</p>
-          </div>
-          <div class="stat-item">
-            <h3>97%</h3>
-            <p>Success Rate</p>
+            <article class="project">
+              <img
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=70"
+                alt="Fitness mobile app"
+                loading="lazy"
+                decoding="async"
+              />
+              <h3>Fitness Mobile App</h3>
+              <p>
+                Cross-platform fitness app with workout tracking, nutrition
+                plans and progress analytics.
+              </p>
+              <p class="project-tech">
+                Flutter, Dart, Firebase, Google Fit API
+              </p>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="section-header">
-          <h5 class="section-subtitle">Let's Connect</h5>
-          <h2 class="section-title">Get In Touch</h2>
-          <p class="section-description">
-            Ready to bring your ideas to life? Let's discuss your project
-          </p>
-        </div>
-        <div class="contact-content">
-          <div class="contact-info">
-            <h3>Ready to start your project?</h3>
-            <p>
-              I'm currently available for freelance work and full-time
-              positions. If you have a project that needs my expertise, don't
-              hesitate to reach out.
-            </p>
-            <div class="contact-details">
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fas fa-envelope"></i>
-                </div>
-                <div class="contact-text">
-                  <h4>Email</h4>
-                  <span>franklinadams773@gmail.com</span>
-                </div>
-              </div>
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fas fa-phone"></i>
-                </div>
-                <div class="contact-text">
-                  <h4>Phone</h4>
-                  <span>+233 241 121 593</span>
-                </div>
-              </div>
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fas fa-map-marker-alt"></i>
-                </div>
-                <div class="contact-text">
-                  <h4>Location</h4>
-                  <span>Accra, Ghana</span>
-                </div>
-              </div>
-            </div>
-            <div class="social-links">
-              <a href="#" class="social-link" title="GitHub">
-                <i class="fab fa-github"></i>
-              </a>
-              <a href="#" class="social-link" title="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-              </a>
-              <a href="#" class="social-link" title="Twitter">
-                <i class="fab fa-twitter"></i>
-              </a>
-              <a href="#" class="social-link" title="Stack Overflow">
-                <i class="fab fa-stack-overflow"></i>
-              </a>
-            </div>
+      <!-- ───────────── Skills ───────────── -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Skills</h2>
+            <p>The languages, frameworks and tools I use most.</p>
           </div>
-          <form class="contact-form">
-            <div class="form-group">
-              <input type="text" placeholder="Your Name" required />
-            </div>
-            <div class="form-group">
-              <input type="email" placeholder="Your Email" required />
-            </div>
-            <div class="form-group">
-              <input type="text" placeholder="Subject" />
-            </div>
-            <div class="form-group">
-              <textarea placeholder="Your Message" rows="5" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">
-              <span>Send Message</span>
-              <i class="fas fa-paper-plane"></i>
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
 
-    <footer>
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-info">
-            <div class="footer-logo">FOAG</div>
-            <p>Building digital experiences that make an impact.</p>
-            <div class="footer-social">
-              <a href="#"><i class="fab fa-github"></i></a>
-              <a href="#"><i class="fab fa-linkedin-in"></i></a>
-              <a href="#"><i class="fab fa-twitter"></i></a>
-              <a href="#"><i class="fab fa-stack-overflow"></i></a>
+          <dl class="skills-list">
+            <div class="skills-row">
+              <dt>Languages</dt>
+              <dd>
+                PHP, JavaScript, TypeScript, Python, Dart, C++, HTML and CSS
+                (including Tailwind CSS)
+              </dd>
             </div>
+            <div class="skills-row">
+              <dt>Frameworks and libraries</dt>
+              <dd>
+                Laravel (Blade), Node.js, Express.js, NestJS, Django, React,
+                Next.js, Vue, Angular, Flutter, Bootstrap
+              </dd>
+            </div>
+            <div class="skills-row">
+              <dt>Databases, APIs and tools</dt>
+              <dd>
+                MySQL, PostgreSQL, MongoDB, SQLite, Firebase, Appwrite, REST
+                APIs, Swagger / OpenAPI, Postman, Docker, Nginx, CDN, Git and
+                GitHub, Figma
+              </dd>
+            </div>
+            <div class="skills-row">
+              <dt>Also</dt>
+              <dd>
+                UI/UX design, graphic design, responsive design, performance
+                optimization
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ───────────── About ───────────── -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>About me</h2>
           </div>
-          <div class="footer-links">
-            <h4>Quick Links</h4>
-            <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about">About</a></li>
-              <li><a href="#skills">Skills</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#contact">Contact</a></li>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p class="about-lead">
+                I'm a backend engineer and full-stack developer with 4+ years of
+                experience building and maintaining scalable web and mobile
+                applications.
+              </p>
+              <p>
+                I work mostly in PHP and JavaScript: Laravel, Node.js, React and
+                Vue.js on top of MySQL, MongoDB and Firebase. My approach pairs
+                clean code with user-centered design, so what I ship is
+                technically solid and pleasant to use.
+              </p>
+              <p>
+                Away from the keyboard, I contribute to open-source projects,
+                mentor junior developers and try out new technologies.
+              </p>
+            </div>
+
+            <ul class="facts">
+              <li><strong>4+</strong> years of experience</li>
+              <li><strong>15+</strong> projects completed</li>
+              <li><strong>97%</strong> client satisfaction</li>
             </ul>
           </div>
-          <div class="footer-newsletter">
-            <h4>Newsletter</h4>
-            <p>Subscribe to my newsletter for the latest updates.</p>
-            <form class="newsletter-form">
-              <input type="email" placeholder="Your Email" required />
-              <button type="submit">
-                <i class="fas fa-paper-plane"></i>
-              </button>
+        </div>
+      </section>
+
+      <!-- ───────────── Contact ───────────── -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Get in touch</h2>
+            <p>
+              I'm available for freelance work and full-time positions. If you
+              have a project that needs my skills, send me a message.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <dl class="contact-list">
+                <div>
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:franklinadams773@gmail.com"
+                      >franklinadams773@gmail.com</a
+                    >
+                  </dd>
+                </div>
+                <div>
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+233241121593">+233 241 121 593</a></dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Accra, Ghana</dd>
+                </div>
+              </dl>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                <span>Subject (optional)</span>
+                <input type="text" name="subject" />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
         </div>
-        <div class="footer-bottom">
-          <p>© 2025 Frank Adams. All rights reserved.</p>
-        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>&copy; <span id="year">2026</span> Frank Gyem. All rights reserved.</p>
+        <a href="#top">Back to top</a>
       </div>
     </footer>
 
     <script src="script.js"></script>
+    <script src="enhancements.js"></script>
   </body>
 </html>

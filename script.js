@@ -1,104 +1,69 @@
-document.addEventListener("DOMContentLoaded", function () {
-  // Mobile menu toggle
-  const hamburger = document.querySelector(".hamburger");
-  const navLinks = document.querySelector(".nav-links");
+(() => {
+  /* ---------- Mobile menu ---------- */
+  const menuBtn = document.querySelector(".menu-btn");
+  const navLinks = document.getElementById("nav-links");
 
-  hamburger.addEventListener("click", function () {
-    this.classList.toggle("active");
-    navLinks.classList.toggle("active");
-  });
-
-  // Close mobile menu when clicking a link
-  document.querySelectorAll(".nav-links a").forEach((link) => {
-    link.addEventListener("click", () => {
-      hamburger.classList.remove("active");
-      navLinks.classList.remove("active");
-    });
-  });
-
-  // Smooth scrolling for anchor links
-  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-    anchor.addEventListener("click", function (e) {
-      e.preventDefault();
-
-      const targetId = this.getAttribute("href");
-      const targetElement = document.querySelector(targetId);
-
-      if (targetElement) {
-        window.scrollTo({
-          top: targetElement.offsetTop - 80,
-          behavior: "smooth",
-        });
-      }
-    });
-  });
-
-  // Sticky header on scroll
-  const header = document.querySelector("header");
-  window.addEventListener("scroll", function () {
-    if (window.scrollY > 100) {
-      header.style.boxShadow = "0 2px 20px rgba(0, 0, 0, 0.1)";
-    } else {
-      header.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.1)";
-    }
-  });
-
-  // Animate skill bars on scroll
-  const skillBars = document.querySelectorAll(".skill-level");
-
-  function animateSkillBars() {
-    skillBars.forEach((bar) => {
-      const width = bar.style.width;
-      bar.style.width = "0";
-
-      setTimeout(() => {
-        bar.style.width = width;
-        bar.style.transition = "width 1.5s ease";
-      }, 100);
-    });
-  }
-
-  // Intersection Observer for skill bars animation
-  const skillsSection = document.querySelector(".skills");
-  const observerOptions = {
-    threshold: 0.3,
+  const setMenu = (open) => {
+    navLinks.classList.toggle("is-open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
   };
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        animateSkillBars();
-        observer.unobserve(entry.target);
-      }
-    });
-  }, observerOptions);
-
-  if (skillsSection) {
-    observer.observe(skillsSection);
-  }
-
-  // Form submission
-  const contactForm = document.querySelector(".contact-form");
-  if (contactForm) {
-    contactForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      // Here you would typically send the form data to a server
-      // For demonstration, we'll just show an alert
-      alert("Thank you for your message! I will get back to you soon.");
-      this.reset();
-    });
-  }
-
-  // Project card hover effect for touch devices
-  const projectCards = document.querySelectorAll(".project-card");
-  projectCards.forEach((card) => {
-    card.addEventListener("touchstart", function () {
-      this.classList.add("hover");
-    });
-
-    card.addEventListener("touchend", function () {
-      this.classList.remove("hover");
-    });
+  menuBtn?.addEventListener("click", () =>
+    setMenu(!navLinks.classList.contains("is-open"))
+  );
+  navLinks?.addEventListener("click", (e) => {
+    if (e.target.closest("a")) setMenu(false);
   });
-});
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setMenu(false);
+  });
+
+  /* ---------- Highlight the section you're reading ---------- */
+  const anchors = [...document.querySelectorAll(".nav-links a")];
+  const byId = new Map(anchors.map((a) => [a.getAttribute("href").slice(1), a]));
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          anchors.forEach((a) => a.classList.remove("is-active"));
+          byId.get(entry.target.id)?.classList.add("is-active");
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+
+    byId.forEach((_, id) => {
+      const section = document.getElementById(id);
+      if (section) observer.observe(section);
+    });
+  }
+
+  /* ---------- Contact form: opens the visitor's email app ---------- */
+  const form = document.getElementById("contact-form");
+  const status = form?.querySelector(".form-status");
+
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const data = new FormData(form);
+    const name = (data.get("name") || "").toString().trim();
+    const email = (data.get("email") || "").toString().trim();
+    const subject =
+      (data.get("subject") || "").toString().trim() ||
+      `Message from ${name}`;
+    const body = `${data.get("message")}\n\n${name}\n${email}`;
+
+    window.location.href =
+      "mailto:franklinadams773@gmail.com" +
+      `?subject=${encodeURIComponent(subject)}` +
+      `&body=${encodeURIComponent(body)}`;
+
+    if (status) status.textContent = "Opening your email app...";
+  });
+
+  /* ---------- Footer year ---------- */
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+})();
